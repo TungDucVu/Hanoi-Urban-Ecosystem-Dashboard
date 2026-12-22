@@ -1,160 +1,160 @@
 {
-    "last_updated": "2026-12-21T18:28:18.746858+00:00",
+    "last_updated": "2026-12-22T01:08:26.507814+00:00",
     "metro": {
-        "aqi": 166,
-        "lst": 10.1,
-        "air_temp": 11.1,
+        "aqi": 174,
+        "lst": 14.1,
+        "air_temp": 12.6,
         "rain_mm": 0.0
     },
     "districts": {
         "Ba Dinh": {
-            "aqi": 185,
-            "lst": 14.6,
+            "aqi": 194,
+            "lst": 18.6,
             "flood_points": 9
         },
         "Hoan Kiem": {
-            "aqi": 190,
-            "lst": 15.0,
+            "aqi": 200,
+            "lst": 19.0,
             "flood_points": 9
         },
         "Tay Ho": {
-            "aqi": 157,
-            "lst": 9.8,
+            "aqi": 165,
+            "lst": 13.8,
             "flood_points": 3
         },
         "Long Bien": {
-            "aqi": 169,
-            "lst": 9.6,
+            "aqi": 177,
+            "lst": 13.6,
             "flood_points": 2
         },
         "Cau Giay": {
-            "aqi": 199,
-            "lst": 14.4,
+            "aqi": 208,
+            "lst": 18.4,
             "flood_points": 9
         },
         "Dong Da": {
-            "aqi": 195,
-            "lst": 16.1,
+            "aqi": 205,
+            "lst": 20.1,
             "flood_points": 13
         },
         "Hai Ba Trung": {
-            "aqi": 189,
-            "lst": 16.0,
+            "aqi": 198,
+            "lst": 20.0,
             "flood_points": 11
         },
         "Hoang Mai": {
-            "aqi": 187,
-            "lst": 11.1,
+            "aqi": 196,
+            "lst": 15.1,
             "flood_points": 4
         },
         "Thanh Xuan": {
-            "aqi": 192,
-            "lst": 16.1,
+            "aqi": 201,
+            "lst": 20.1,
             "flood_points": 11
         },
         "Soc Son": {
-            "aqi": 119,
-            "lst": 8.4,
+            "aqi": 125,
+            "lst": 12.4,
             "flood_points": 1
         },
         "Dong Anh": {
-            "aqi": 162,
-            "lst": 8.7,
+            "aqi": 170,
+            "lst": 12.7,
             "flood_points": 1
         },
         "Gia Lam": {
-            "aqi": 157,
-            "lst": 8.8,
+            "aqi": 165,
+            "lst": 12.8,
             "flood_points": 1
         },
         "Thanh Tri": {
-            "aqi": 172,
-            "lst": 9.3,
+            "aqi": 180,
+            "lst": 13.3,
             "flood_points": 2
         },
         "Bac Tu Liem": {
-            "aqi": 172,
-            "lst": 10.2,
+            "aqi": 180,
+            "lst": 14.2,
             "flood_points": 3
         },
         "Nam Tu Liem": {
-            "aqi": 179,
-            "lst": 10.3,
+            "aqi": 187,
+            "lst": 14.3,
             "flood_points": 3
         },
         "Me Linh": {
-            "aqi": 146,
-            "lst": 8.6,
+            "aqi": 153,
+            "lst": 12.6,
             "flood_points": 1
         },
         "Ha Dong": {
-            "aqi": 179,
-            "lst": 10.3,
+            "aqi": 187,
+            "lst": 14.3,
             "flood_points": 3
         },
         "Son Tay": {
-            "aqi": 132,
-            "lst": 8.5,
+            "aqi": 139,
+            "lst": 12.5,
             "flood_points": 1
         },
         "Ba Vi": {
-            "aqi": 99,
-            "lst": 8.3,
+            "aqi": 104,
+            "lst": 12.3,
             "flood_points": 1
         },
         "Phuc Tho": {
-            "aqi": 122,
-            "lst": 8.5,
+            "aqi": 128,
+            "lst": 12.5,
             "flood_points": 1
         },
         "Dan Phuong": {
-            "aqi": 129,
-            "lst": 8.7,
+            "aqi": 135,
+            "lst": 12.7,
             "flood_points": 1
         },
         "Hoai Duc": {
-            "aqi": 159,
-            "lst": 9.0,
+            "aqi": 167,
+            "lst": 13.0,
             "flood_points": 2
         },
         "Quoc Oai": {
-            "aqi": 126,
-            "lst": 8.5,
+            "aqi": 132,
+            "lst": 12.5,
             "flood_points": 1
         },
         "Thach That": {
-            "aqi": 136,
-            "lst": 8.6,
+            "aqi": 142,
+            "lst": 12.6,
             "flood_points": 1
         },
         "Chuong My": {
-            "aqi": 129,
-            "lst": 8.5,
+            "aqi": 135,
+            "lst": 12.5,
             "flood_points": 1
         },
         "Thanh Oai": {
-            "aqi": 139,
-            "lst": 8.5,
+            "aqi": 146,
+            "lst": 12.5,
             "flood_points": 1
         },
         "Thuong Tin": {
-            "aqi": 146,
-            "lst": 8.6,
+            "aqi": 153,
+            "lst": 12.6,
             "flood_points": 1
         },
         "Phu Xuyen": {
-            "aqi": 136,
-            "lst": 8.4,
+            "aqi": 142,
+            "lst": 12.4,
             "flood_points": 1
         },
         "Ung Hoa": {
-            "aqi": 122,
-            "lst": 8.4,
+            "aqi": 128,
+            "lst": 12.4,
             "flood_points": 1
         },
         "My Duc": {
-            "aqi": 109,
-            "lst": 8.4,
+            "aqi": 114,
+            "lst": 12.4,
             "flood_points": 1
         }
     },
@@ -163,8 +163,8 @@
         "Endpoint https://api.waqi.info/feed/vietnam/hanoi/french-embassy/ returned status: error",
         "Endpoint https://api.waqi.info/feed/vietnam/hanoi/chi-cuc-bvmt-hanoi/ returned status: error",
         "Station Hanoi, Vietnam (Hà Nội) returned non-numeric AQI: -",
-        "Fetched AQI from United Nations International School of Hanoi, Vietnam (Trường Quốc tế Liên Hợp Quốc Hà Nội): 166",
-        "Selected realistic AQI 166 from United Nations International School of Hanoi, Vietnam (Trường Quốc tế Liên Hợp Quốc Hà Nội)",
-        "Successfully fetched weather: Temp=11.1°C, SoilTemp=10.1°C, Rain=0.0mm"
+        "Fetched AQI from United Nations International School of Hanoi, Vietnam (Trường Quốc tế Liên Hợp Quốc Hà Nội): 174",
+        "Selected realistic AQI 174 from United Nations International School of Hanoi, Vietnam (Trường Quốc tế Liên Hợp Quốc Hà Nội)",
+        "Successfully fetched weather: Temp=12.6°C, SoilTemp=14.1°C, Rain=0.0mm"
     ]
 }
